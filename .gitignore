@@ -1,0 +1,16 @@
+.DS_Store
+**/.build/
+**/.swiftpm/
+ios/Config/Local.xcconfig
+DerivedData/
+**/DerivedData/
+**/xcuserdata/
+*.xcuserstate
+*.log
+output/
+artifacts/
+
+# 本机开发记录（含本机路径、设备信息），只留本地
+docs/requirements.md
+docs/codex-handoff-*.md
+fixtures/reference/pr.diff
